@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conception · Chaline Villaume</title>
+<meta name="claude:search" content="Page de conception d'un portfolio étudiant : inspirations, arborescence du site, wireframe en niveaux de gris et maquette de la page d'accueil affichée en direct dans un cadre ordinateur et un cadre téléphone. Style bordeaux et blanc.">
+<meta name="description" content="Conception du portfolio de Chaline Villaume : inspirations, arborescence, wireframe et maquette de la page d'accueil.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Anton&family=Mrs+Saint+Delafield&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%236e1b1f%22/%3E%3Ctext x=%2216%22 y=%2223%22 font-size=%2219%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Georgia%22%3EC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="inner">
+
+<header class="site-header">
+  <a class="brand" href="index.html">Chaline Villaume</a>
+  <nav aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="index.html#about">À propos</a></li>
+      <li><a href="index.html#case">Projets</a></li>
+      <li><a href="realisations.html">Réalisations</a></li>
+      <li><a href="index.html#education">Parcours</a></li>
+      <li><a href="index.html#experience">Expériences</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="book" id="contenu">
+<section class="sheet w intro-r">
+  <h1>Conception du site</h1>
+  <p class="lede-r">De l'inspiration à la maquette : les étapes qui ont mené à la page d'accueil de mon portfolio.</p>
+</section>
+
+<section class="sheet doc" aria-labelledby="inspi">
+  <h2 id="inspi" class="small-h">1. Inspirations</h2>
+  <p>J'ai cherché des portfolios créatifs sur Pinterest et retenu trois pistes :</p>
+  <ul>
+    <li><strong>Un « Creative Portfolio » éditorial</strong> (<a href="https://pin.it/29jQPV8oL">épingle Pinterest</a>) : fond crème, grand titre à empattements, pellicule photo. J'en ai gardé l'esprit magazine.</li>
+    <li><strong>Un book de community manager bordeaux et blanc</strong> : grands titres rétro très épais, sections présentées comme des doubles pages (About me, I create, The case, Stories, Highlights, Education). C'est la base de ma palette et de la structure de l'accueil.</li>
+    <li><strong>Une page d'accueil « Social Media Strategy »</strong> : nom en capitales condensées bordeaux sur fond blanc, mot manuscrit en signature, icônes en bas de page. C'est le modèle de mon premier écran.</li>
+  </ul>
+  <p>Ces visuels appartiennent à leurs auteurs : je ne les reproduis pas ici, je décris seulement ce que j'en ai retenu.</p>
+</section>
+
+<section class="sheet doc" aria-labelledby="arbo">
+  <h2 id="arbo" class="small-h">2. Arborescence</h2>
+  <p>Le site compte trois pages reliées par une barre de navigation commune. La page d'accueil se lit d'une traite grâce à des ancres.</p>
+  <figure class="cfig"><img src="conception/arborescence.png" alt="Arborescence : Accueil, Réalisations et Mentions légales, avec leurs sections"></figure>
+</section>
+
+<section class="sheet doc" aria-labelledby="wire">
+  <h2 id="wire" class="small-h">3. Wireframe</h2>
+  <p>Le zoning en niveaux de gris fixe la place de chaque bloc sur ordinateur et sur téléphone, avant de choisir couleurs et polices.</p>
+  <figure class="cfig"><img src="conception/wireframe.png" alt="Wireframe de la page d'accueil en version ordinateur et téléphone"></figure>
+</section>
+
+<section class="sheet doc" aria-labelledby="maq">
+  <h2 id="maq" class="small-h">4. Maquette</h2>
+  <p>La maquette applique la charte : bordeaux <span class="sw" style="background:#6e1b1f"></span> #6e1b1f, bordeaux foncé <span class="sw" style="background:#4f1114"></span> #4f1114, papier <span class="sw" style="background:#f7f3f1"></span> #f7f3f1, rose poudré <span class="sw" style="background:#e9c9c6"></span> #e9c9c6. Polices : Anton pour le nom, Mrs Saint Delafield pour la signature, Abril Fatface pour les titres, Quicksand pour le texte.</p>
+  <p>Ci-dessous, la page d'accueil réelle, affichée en direct dans un cadre ordinateur et un cadre téléphone.</p>
+  <div class="devices">
+    <div class="laptop"><div class="screen"><iframe src="index.html" title="Maquette ordinateur de la page d'accueil" loading="lazy" tabindex="-1"></iframe></div></div>
+    <div class="phone"><div class="screen"><iframe src="index.html" title="Maquette téléphone de la page d'accueil" loading="lazy" tabindex="-1"></iframe></div></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 Chaline Villaume</p>
+  <p><a href="realisations.html">Réalisations professionnelles</a> · <a href="mentions-legales.html">Mentions légales &amp; confidentialité</a> · <a href="conception.html">Conception du site</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
